@@ -1,162 +1,114 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Abdul%20Rehman%20Yousaf&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AIOps%20Engineer%20%7C%20Automation%20%7C%20Python%20Development&descAlignY=58&descSize=18" alt="Profile header" />
-</div>
-
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2563EB&center=true&vCenter=true&width=700&lines=AIOps+Engineer;Automating+intelligent+operations;Building+systems+that+respond" alt="Typing introduction" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Abdul%20Rehman%20Yousaf&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=DevSecOps%20%26%20AI%20Engineer%20%7C%20FastAPI%20%C2%B7%20LangGraph%20%C2%B7%20Claude%20Agents&descAlignY=58&descSize=18" alt="Profile header" />
 </div>
 
 <div align="center">
 
-  <a href="https://github.com/arycloud">
-    <img src="https://img.shields.io/badge/GitHub-arycloud-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=arycloud&style=for-the-badge&color=2563eb" alt="Profile views" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ary01)
+[![Website](https://img.shields.io/badge/Website-aryousaf.tech-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aryousaf.tech)
+[![Email](https://img.shields.io/badge/Email-ar@aryousaf.tech-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ar@aryousaf.tech)
 
 </div>
 
-## I build systems that do more than run — they respond. ⚙️
+---
 
-I’m **Abdul Rehman**, an **AIOps Engineer at Al Nafi** building where **automation, intelligent software, and reliable operations** meet.
+## About Me
 
-🔭 Building practical AI tools, APIs, and operational workflows at **Al Nafi**
+I'm a **DevSecOps and AI Engineer** at Al Nafi International College, where I architect and ship production AI platforms — with security baked in at every layer.
 
-🌱 Growing deeper into **observability, LLM applications, RAG, agents, and reliable system design**
+My work sits at the intersection of **agentic AI systems** and **secure infrastructure** — building LLM pipelines that are not just intelligent, but hardened, deployable, and observable.
 
-💬 Ask me about **Python, machine learning, backend engineering, automation, APIs, and turning messy problems into working software**
+- 🔐 **DevSecOps:** SonarQube SAST · ClamAV · JWT/bcrypt · Signed URLs · GitHub Actions CI/CD
+- 🤖 **Agentic AI:** LangGraph · Claude Agents SDK · Multi-agent orchestration · RAG systems
+- 🚀 **Backend:** FastAPI · Django · PostgreSQL · ClickHouse · Redis · Celery
+- ☁️ **Cloud:** AWS · GCP · Docker · Kubernetes · Cloudflare
 
-⚡ Fun fact: The best automation is the kind people notice only when it stops working.
+---
 
-## Featured work
+## What I've Built
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/arycloud/HaqooqAI">⚖️ HaqooqAI</a></h3>
-      <p>An AI service that turns domain knowledge into accessible, LLM-powered responses.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/LLM%20Applications-111827?style=flat-square" alt="LLM applications" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/arycloud/read-aura">📚 Read Aura</a></h3>
-      <p>A semantic search and recommendation workflow using embeddings, LangChain, Chroma, and Gradio.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" alt="RAG" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/arycloud/plan-pilot">🧭 Plan Pilot</a></h3>
-      <p>An AI planning workflow that turns natural-language goals into actionable subtasks.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/AI%20Agents-111827?style=flat-square" alt="AI agents" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/arycloud/Bookli">📖 Bookli</a></h3>
-      <p>A books library application built with a REST API on top of Flask.</p>
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/REST%20API-2563EB?style=flat-square" alt="REST API" />
-    </td>
-  </tr>
-</table>
+### 🔷 KOMPASS — AI Career Assessment Platform
+Async career assessment engine with a **defense-in-depth security architecture**:
+- ClamAV malware scanning + python-magic file-type validation on every CV upload
+- Multi-agent LangGraph pipeline → PDF report with optional human review gate
+- SonarQube SAST in GitHub Actions CI · Signed Cloudflare R2 URLs for delivery
+- **Stack:** FastAPI · LangGraph · Claude Agents SDK · Celery · Redis · PostgreSQL · Docker
 
-## Behind the scenes 🔒
+### 🔷 Orai — Analytics Intelligence Agent
+AI agent over ClickHouse + OpenReplay session data for 1,000+ e-learning students:
+- Clusters session errors hourly via APScheduler
+- Generates nightly intelligence digests · Natural language analytics querying
+- **Stack:** FastAPI · ClickHouse · asyncpg · Redis · Anthropic Claude · Docker
 
-Some of my most hands-on AI work lives in private projects:
+### 🔷 VideoGen — Script-to-Video AI Pipeline
+Input: a PDF/text script → Output: branded 1080×1920 MP4
+- Claude plans the storyboard · ElevenLabs clones the voice · Remotion renders
+- Animated captions, 15+ scene types, frame-synced SFX
+- **Stack:** Node.js · TypeScript · Remotion · Claude API · ElevenLabs
 
-- **Multi-agent research systems** that break down complex questions, search the web, critique findings, and produce cited reports—with semantic caching, budget-aware execution, and graceful failure recovery.
-- **AI content automation** that generates SEO-ready articles, supports human review, and publishes or schedules content through a WordPress API.
-- **Grounded legal AI** using document embeddings, vector retrieval, tool-using agents, FastAPI, and a chat interface to return source-aware answers.
+### 🔷 HaqooqAI — AI-Powered Legal Assistant
+RAG pipeline for Pakistani legal knowledge:
+- Full pipeline: chunking → embedding → intelligent retrieval
+- Local LLM serving via Ollama · ChromaDB vector store · Privacy-preserving by design
 
-## Selected work at Al Nafi
+---
 
-Alongside my personal projects, I’ve contributed to a portfolio of AI-powered products and practical software systems at **Al Nafi**:
+## Tech Stack
 
 <div align="center">
 
-| Project | Focus |
-| --- | --- |
-| [Videogen](https://github.com/Al-Nafi/videogen) | AI-assisted video generation and media workflows |
-| [KOMPASS](https://github.com/Al-Nafi/KOMPASS) | Product engineering and intelligent workflow development |
-| [Orai](https://github.com/Al-Nafi/orai) | AI product development and automation |
-| [Clipper](https://github.com/Al-Nafi/clipper) | Practical software tooling and workflow automation |
-| [AI Marketing Agent](https://github.com/Al-Nafi/ai-marketing-agent) | AI-powered marketing and content automation |
-| [Medicore](https://github.com/Al-Nafi/medicore) | Applied product engineering for the healthcare domain |
-| [Qubix](https://github.com/Al-Nafi/qubix) | Intelligent product systems and platform development |
+**AI & LLM**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=flat-square&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Claude_Agents-191919?style=flat-square&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+
+**DevSecOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+**Data & Cloud**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
+
+**ML**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 
 </div>
 
-## Practical skillset
+---
+
+## GitHub Stats
 
 <div align="center">
-
-| Capability | Hands-on focus |
-| --- | --- |
-| **AIOps & automation** | AI-assisted workflows · task planning · operational tooling · workflow automation |
-| **Backend engineering** | REST APIs · Django · FastAPI · Flask · authentication · testing |
-| **AI / ML delivery** | LLM applications · RAG · embeddings · semantic search · TensorFlow · statistics |
-| **Data & reliability** | SQL · PostgreSQL · Chroma · Docker · Linux · Git · monitoring-minded development |
-
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=arycloud&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arycloud&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
-## AI toolkit
+---
+
+## Currently
+
+- 🏗️ Building secure agentic AI platforms at **Al Nafi International College**
+- 📚 EduQual Level 6 AIOps — UK-accredited qualification *(in progress)*
+- 🇨🇦 Pursuing Canadian PR via Express Entry (NOC 21232)
+- 🎓 Teaching DevSecOps & AI Operations curriculum
+
+---
 
 <div align="center">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logoColor=white" alt="Retrieval augmented generation" />
-</div>
-
-<div align="center">
-  <sub>LLM applications · multi-agent workflows · voice AI · embeddings · semantic search · automation</sub>
-</div>
-
-## Toolkit
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,django,fastapi,flask,docker,kubernetes,postgres,linux,git,github" alt="AIOps engineering toolkit" />
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=tensorflow,redis,graphql,nginx,aws,azure,gcp,terraform" alt="Cloud, AI, and platform technologies" />
-
-</div>
-
-## Contributions in motion
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/arycloud/arycloud/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
-</div>
-
-## GitHub at a glance
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=arycloud&show_icons=true&hide_border=true&theme=transparent&title_color=2563eb&icon_color=2563eb&text_color=64748b&rank_icon=github" alt="Abdul's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arycloud&layout=compact&hide_border=true&theme=transparent&title_color=2563eb&text_color=64748b&langs_count=8" alt="Abdul's most used languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arycloud&bg_color=ffffff&color=2563eb&line=2563eb&point=0f172a&area=true&hide_border=true" alt="GitHub contribution activity" />
-</div>
-
-## Let's connect
-
-I’m always interested in thoughtful conversations about **AI, machine learning, developer tools, and building products that matter**.
-
-<div align="center">
-  <a href="https://github.com/arycloud">GitHub</a>
-  ·
-  <a href="https://pythonist.org">Website</a>
-</div>
-
-<div align="center">
-  <sub>Built with curiosity, shipped with purpose.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" />
 </div>
