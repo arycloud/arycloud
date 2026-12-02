@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Abdul%20Rehman%20Yousaf&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=DevSecOps%20%26%20AI%20Engineer%20%7C%20FastAPI%20%C2%B7%20LangGraph%20%C2%B7%20Claude%20Agents&descAlignY=58&descSize=18" alt="Profile header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Abdul%20Rehman%20Yousaf&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=DevSecOps%20%26%20AI%20Engineer%20%7C%20FastAPI%20%7C%20LangGraph%20%7C%20Claude%20Agents&descAlignY=58&descSize=18" alt="Profile header" />
 </div>
 
 <div align="center">
@@ -94,8 +94,8 @@ RAG pipeline for Pakistani legal knowledge:
 ## GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=arycloud&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arycloud&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://streak-stats.demolab.com?user=arycloud&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arycloud&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </div>
 
 ---
@@ -110,5 +110,5 @@ RAG pipeline for Pakistani legal knowledge:
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer&text=&fontSize=0" />
 </div>
