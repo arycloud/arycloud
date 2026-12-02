@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Abdul%20Rehman%20Yousaf&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=DevSecOps%20%26%20AI%20Engineer%20%7C%20FastAPI%20%7C%20LangGraph%20%7C%20Claude%20Agents&descAlignY=58&descSize=18" alt="Profile header" />
+
+# Abdul Rehman Yousaf
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=DevSecOps+%26+AI+Engineer;FastAPI+%7C+LangGraph+%7C+Claude+Agents+SDK;Building+Secure+AI+Systems+%40+Al+Nafi;Agentic+AI+%7C+Docker+%7C+Kubernetes+%7C+SonarQube" alt="Typing SVG" />
+
 </div>
 
 <div align="center">
@@ -110,5 +114,5 @@ RAG pipeline for Pakistani legal knowledge:
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer&text=&fontSize=0" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=2000&color=2563EB&center=true&vCenter=true&width=400&lines=Open+to+Canada+%26+USA+opportunities;ar%40aryousaf.tech" alt="Footer" />
 </div>
